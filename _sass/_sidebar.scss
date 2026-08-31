@@ -220,6 +220,23 @@
     white-space: nowrap;
   }
 
+  .author__affiliation {
+    display: flex;
+    align-items: flex-start;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+
+    i {
+      flex: 0 0 auto;
+      margin-top: 0.25em;
+    }
+
+    span {
+      min-width: 0;
+    }
+  }
+
   a {
     display: block;
     margin-bottom: 5px;
