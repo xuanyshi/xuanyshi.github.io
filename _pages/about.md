@@ -10,9 +10,9 @@ redirect_from:
 
 My name is Xuanyu Shi.
 
-I am currently a Health Data Science PhD Candidate at the National Institute of Health Data Science, Peking University. My research interests include biomedical literature mining, automatic evidence synthesis, health causal knowledge network, and AI for evidence-based medicine.
+I am a postdoctoral fellow and assistant researcher at the [Institute of Medical Technology, Peking University Health Science Center](https://imt.bjmu.edu.cn/en/ABOUT/index.htm). My research focuses on the application of artificial intelligence and knowledge graphs to cancer epidemiology, including biomedical literature mining, automated evidence synthesis, causal knowledge networks, and evidence triangulation across study designs.
 
-My PhD supervisor: [Dr. Jian Du](https://www.nihds.pku.edu.cn/en/info/1027/1024.htm)
+I received my PhD in Health Data Science from Peking University in 2026 under the supervision of [Dr. Jian Du](https://www.nihds.pku.edu.cn/en/info/1027/1024.htm). My postdoctoral supervisor is [Prof. Qimin Zhan](https://pkuici.bjmu.edu.cn/szdw/yjyPI/zqm/index.htm).
 
 Education
 ======
@@ -21,15 +21,16 @@ Education
 2018-2020, MS, Data Science, Drexel University, Philadelphia, PA, USA \
 2013-2017, BS, Statistics, University of Iowa, Iowa City, IA, USA
 
-Working Experience
+Professional Experience
 ======
 
+2026-present, Postdoctoral Fellow and Assistant Researcher, Institute of Medical Technology, Peking University Health Science Center, Beijing, China \
 2020-2022, Research assistant, National Institute of Health Data Science, Peking University, Beijing, China \
 2018-2018, Summer intern, Department of Data Platform, Megvii, Beijing, China \
 2017-2018, Business analyst intern, Forepont Capital Partners, New York, NY, USA \
 2016-2016, Risk management intern, Department of Risk Management, Generali China, Beijing, China
 
-Academic Services
+Academic Service
 ======
 
 Conference reviewer:
@@ -37,8 +38,26 @@ Conference reviewer:
 
 Journal reviewer:
 - Health Data Science
+- Scientific Data
 - Frontiers in Endocrinology
 - Frontiers in Public Health
+
+Leadership and editorial roles:
+- Deputy Secretary-General, Artificial Intelligence Committee, Chinese Society of Microcirculation (2026-present)
+- Young Editorial Board Member, Interdisciplinary Nursing Research (2026-present)
+
+Research Projects
+======
+
+Current projects:
+- Participant, National Natural Science Foundation of China Key Program, “Epidemiological Methods for Big Data-Driven Active Post-Marketing Surveillance of Vaccine Safety” (82330107)
+- Participant, Michigan Medicine-PKUHSC Joint Institute Award (BMU2026JIUM001)
+
+Previous projects:
+- Participant, National Key R&D Program of China Young Scientists Project, “Development of a Suite of Tools for Automatically Generating Causal Graphs from Biomedical and Epidemiological Research Data” (2022YFF0712000)
+- Participant, National Natural Science Foundation of China General Program, “Theory, Methods, and Applications of Representing and Measuring Uncertain Scientific Knowledge: A Medical Case Study” (72074006)
+
+These projects have provided experience in directed acyclic graph construction, knowledge uncertainty analysis, and bias control in real-world studies.
 
 Publications {#publications}
 ======
