@@ -72,6 +72,16 @@
     }
   }
 
+  .profile-details {
+    p:has(+ ul), li {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 $indent-var;
+    }
+  }
+
   a {
     text-decoration: underline;
 

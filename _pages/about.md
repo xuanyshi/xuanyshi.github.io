@@ -30,6 +30,8 @@ Professional Experience
 2017-2018, Business analyst intern, Forepont Capital Partners, New York, NY, USA \
 2016-2016, Risk management intern, Department of Risk Management, Generali China, Beijing, China
 
+<div class="profile-details" markdown="1">
+
 Fellowships and Honors
 ======
 
@@ -67,6 +69,8 @@ Previous projects:
 - Participant, National Natural Science Foundation of China General Program, “Theory, Methods, and Applications of Representing and Measuring Uncertain Scientific Knowledge: A Medical Case Study” (72074006)
 
 These projects have provided experience in directed acyclic graph construction, knowledge uncertainty analysis, and bias control in real-world studies.
+
+</div>
 
 Publications {#publications}
 ======
