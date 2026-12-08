@@ -71,6 +71,8 @@ These projects have provided experience in directed acyclic graph construction, 
 Publications {#publications}
 ======
 
+**[<span style="color: blue; font-weight: bold;">1st author</span>, Preprint 2026]** **Xuanyu Shi**, Guanghui Deng, Jian Du. [Bias-domain triangulation of non-convergent observational evidence in mental health research](https://doi.org/10.64898/2026.07.07.26357342). medRxiv, 2026.
+
 **[<span style="color: blue; font-weight: bold;">1st author</span>, Nature Communications 2025]** **Xuanyu Shi**, Wenjing Zhao, Ting Chen, Chao Yang, Jian Du. [Evidence triangulator: using large language models to extract and synthesize causal evidence across study designs](https://www.nature.com/articles/s41467-025-62783-x). Nature Communications, 2025, 16: 7355.
 
 **[Science Bulletin 2025]** Xin Guo, Jiakang Huo, Wanwei Dai, Tong Wang, Han Xiao, Wenjing Zhao, **Xuanyu Shi**, Xueheng Wang, Yang Gao, Zhi Li, Rui Zhan, Wenli Xu, Jian Du, Erdan Dong. [Global rehabilitation research equality index across health conditions during 1990–2019: an alignment analysis between bibliographic and epidemiological data](https://www.sciencedirect.com/science/article/pii/S2095927325001744). Science Bulletin, 2025, 70(7): 1057-1061.
