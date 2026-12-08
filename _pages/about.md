@@ -35,6 +35,9 @@ Fellowships and Honors
 
 - Selected for the Boya Postdoctoral Fellowship, Peking University Health Science Center (2026, second round).
 - Selected for the inaugural doctoral cohort of the Young Elite Scientist Sponsorship Program, China Association for Science and Technology (2024).
+- National Scholarship for Doctoral Students, Peking University.
+- Outstanding Student, Peking University.
+- Outstanding Research Award, Peking University.
 
 Academic Service
 ======
