@@ -10,7 +10,7 @@ redirect_from:
 
 My name is Xuanyu Shi.
 
-I am a postdoctoral fellow and assistant researcher at the [Institute of Medical Technology, Peking University Health Science Center](https://imt.bjmu.edu.cn/en/ABOUT/index.htm). My research focuses on the application of artificial intelligence and knowledge graphs to cancer epidemiology, including biomedical literature mining, automated evidence synthesis, causal knowledge networks, and evidence triangulation across study designs.
+I am a Boya postdoctoral fellow and assistant researcher at the [Institute of Medical Technology, Peking University Health Science Center](https://imt.bjmu.edu.cn/en/ABOUT/index.htm). My research focuses on the application of artificial intelligence and knowledge graphs to cancer epidemiology, including biomedical literature mining, automated evidence synthesis, causal knowledge networks, and evidence triangulation across study designs.
 
 I received my PhD in Health Data Science from Peking University in 2026 under the supervision of [Dr. Jian Du](https://www.nihds.pku.edu.cn/en/info/1027/1024.htm). My postdoctoral supervisor is [Prof. Qimin Zhan](https://pkuici.bjmu.edu.cn/szdw/yjyPI/zqm/index.htm).
 
