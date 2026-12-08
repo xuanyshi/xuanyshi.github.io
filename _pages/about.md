@@ -30,6 +30,11 @@ Professional Experience
 2017-2018, Business analyst intern, Forepont Capital Partners, New York, NY, USA \
 2016-2016, Risk management intern, Department of Risk Management, Generali China, Beijing, China
 
+Fellowships and Honors
+======
+
+- Selected as a candidate for the Boya Postdoctoral Fellowship, Peking University Health Science Center (2026, second round). [Official candidate list](https://postdocs.bjmu.edu.cn/docs/2026-12/9027bcb62a1347218044f50697df4a5d.pdf#page=2).
+
 Academic Service
 ======
 
@@ -58,6 +63,13 @@ Previous projects:
 - Participant, National Natural Science Foundation of China General Program, “Theory, Methods, and Applications of Representing and Measuring Uncertain Scientific Knowledge: A Medical Case Study” (72074006)
 
 These projects have provided experience in directed acyclic graph construction, knowledge uncertainty analysis, and bias control in real-world studies.
+
+Media Coverage
+======
+
+- **China Science Daily** (25 August 2025, p. 3). In a feature on our Evidence Triangulator study, I discussed the time and judgment involved in manually comparing evidence across study designs. [Read the article in Chinese](https://news.sciencenet.cn/sbhtmlnews/2025/8/386099.shtm).
+- **Guangming Online** (23 July 2026). The report names me as one of three academic secretaries who helped organize the forum on AI in biomedical big data research at the annual meeting of the China Association for Science and Technology. [Read the forum report in Chinese](https://tech.gmw.cn/2026-07/23/content_38903470.htm).
+- **Health Data Science** (22 May 2024). In the journal’s press release, I explained why we brought publications, datasets, patents, grants and clinical trials together in a single resource for health AI research. [EurekAlert!](https://www.eurekalert.org/news-releases/1045581) · [Medical Xpress](https://medicalxpress.com/news/2024-05-curated-bibliographic-dataset-advances-health.html).
 
 Publications {#publications}
 ======
