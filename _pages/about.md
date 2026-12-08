@@ -33,7 +33,7 @@ Professional Experience
 Fellowships and Honors
 ======
 
-- Selected as a candidate for the Boya Postdoctoral Fellowship, Peking University Health Science Center (2026, second round). [Official candidate list](https://postdocs.bjmu.edu.cn/docs/2026-12/9027bcb62a1347218044f50697df4a5d.pdf#page=2).
+- Selected for the Boya Postdoctoral Fellowship, Peking University Health Science Center (2026, second round). [Official notice](https://postdocs.bjmu.edu.cn/docs/2026-12/9027bcb62a1347218044f50697df4a5d.pdf#page=2).
 
 Academic Service
 ======
