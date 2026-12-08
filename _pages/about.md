@@ -64,13 +64,6 @@ Previous projects:
 
 These projects have provided experience in directed acyclic graph construction, knowledge uncertainty analysis, and bias control in real-world studies.
 
-Media Coverage
-======
-
-- **China Science Daily** (25 August 2025, p. 3). In a feature on our Evidence Triangulator study, I discussed the time and judgment involved in manually comparing evidence across study designs. [Read the article in Chinese](https://news.sciencenet.cn/sbhtmlnews/2025/8/386099.shtm).
-- **Guangming Online** (23 July 2026). The report names me as one of three academic secretaries who helped organize the forum on AI in biomedical big data research at the annual meeting of the China Association for Science and Technology. [Read the forum report in Chinese](https://tech.gmw.cn/2026-07/23/content_38903470.htm).
-- **Health Data Science** (22 May 2024). In the journal’s press release, I explained why we brought publications, datasets, patents, grants and clinical trials together in a single resource for health AI research. [EurekAlert!](https://www.eurekalert.org/news-releases/1045581) · [Medical Xpress](https://medicalxpress.com/news/2024-05-curated-bibliographic-dataset-advances-health.html).
-
 Publications {#publications}
 ======
 
@@ -97,3 +90,10 @@ Publications {#publications}
 **[Frontiers of Medicine 2022]** Huai-yu Wang, Suyuan Peng, Zhanghui Ye, Pengfei Li, Qing Li, **Xuanyu Shi**, Rui Zeng, Ying Yao, Fan He, Junhua Li, Liu Liu, Shuwang Ge, Xianjun Ke, Zhibin Zhou, Gang Xu, Ming-hui Zhao, Haibo Wang, Luxia Zhang, Erdan Dong. [Renin-angiotensin system inhibitor is associated with the reduced risk of all-cause mortality in COVID-19 among patients with/without hypertension](https://link.springer.com/article/10.1007/s11684-021-0850-9). Frontiers of Medicine, 2022, 16(1): 102-110.
 
 **[Nephrology Dialysis Transplantation 2020]** Suyuan Peng, Huai-Yu Wang, Xiaoyu Sun, Pengfei Li, Zhanghui Ye, Qing Li, Jinwei Wang, **Xuanyu Shi**, Liu Liu, Ying Yao, Rui Zeng, Fan He, Junhua Li, Shuwang Ge, Xianjun Ke, Zhibin Zhou, Erdan Dong, Haibo Wang, Gang Xu, Luxia Zhang, Ming-Hui Zhao. [Early versus late acute kidney injury among patients with COVID-19—a multicenter study from Wuhan, China](https://academic.oup.com/ndt/article-abstract/35/12/2095/6020340). Nephrology Dialysis Transplantation, 2020, 35(12): 2095-2102.
+
+Media Coverage
+======
+
+- **China Science Daily** (25 August 2025, p. 3). In a feature on our Evidence Triangulator study, I discussed the time and judgment involved in manually comparing evidence across study designs. [Read the article in Chinese](https://news.sciencenet.cn/sbhtmlnews/2025/8/386099.shtm).
+- **Guangming Online** (23 July 2026). The report names me as one of three academic secretaries who helped organize the forum on AI in biomedical big data research at the annual meeting of the China Association for Science and Technology. [Read the forum report in Chinese](https://tech.gmw.cn/2026-07/23/content_38903470.htm).
+- **Health Data Science** (22 May 2024). In the journal’s press release, I explained why we brought publications, datasets, patents, grants and clinical trials together in a single resource for health AI research. [EurekAlert!](https://www.eurekalert.org/news-releases/1045581) · [Medical Xpress](https://medicalxpress.com/news/2024-05-curated-bibliographic-dataset-advances-health.html).
