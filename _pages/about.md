@@ -33,7 +33,7 @@ Professional Experience
 Fellowships and Honors
 ======
 
-- Selected for the Boya Postdoctoral Fellowship, Peking University Health Science Center (2026, second round).
+- Boya Postdoctoral Fellowship, Peking University Health Science Center (2026).
 - Young Elite Scientists Sponsorship Program by CAST – Doctoral Student Special Plan (2024).
 - National Scholarship for Doctoral Students, Peking University (2025).
 - Outstanding Student, Peking University (2025).
